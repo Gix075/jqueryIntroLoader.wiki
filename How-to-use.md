@@ -21,7 +21,7 @@ $(document).ready(function(){
               style: 'dark', //css style
               stop: true, //auto intro page stop (on window load)
               fixed: true, //position:fixed;
-              delayTime: 1000, //delay time to start animation
+              delayTime: 1000, //delay time before animation start
               animationTime: 500 //duration
           } 
   }
