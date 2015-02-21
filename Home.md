@@ -6,6 +6,20 @@ This wiki is under costruction, please read documentation on [plugin homepage](h
 
 ## Plugin Hystory
 
+**version 1.4.2**<br>
+*------------------*<br>
+Some javascript bugs fixed.<br>
+
+**version 1.4.1**<br>
+*------------------*<br>
+z-index css property setted on value 9999.<br>
+
+**version 1.4.0**<br>
+*------------------*<br>
+Some option names was changed. <br>
+Read documentation to learn more about this changes.<br>
+[documentation](http://factory.brainleaf.eu/jqueryIntroLoader/documentation.php).
+
 **version 1.3.9**<br>
 *------------------*<br>
 .destroy() method added. 
