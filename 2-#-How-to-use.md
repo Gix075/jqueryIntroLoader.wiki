@@ -16,13 +16,13 @@ $(document).ready(function(){
        animation: { 
           name: 'simpleLoader', //animation name
           options: { 
-              effect:'slideUp', //animation effect
+              exitFx:'slideUp', //animation effect
               ease: "easeInOutCirc", //easing
               style: 'dark', //css style
               stop: true, //auto intro page stop (on window load)
               fixed: true, //position:fixed;
-              delayTime: 1000, //delay time before animation start
-              animationTime: 500 //duration
+              delayBefore: 1000, //delay time before animation start
+              exitTime: 500 //duration
           } 
   }
 });
