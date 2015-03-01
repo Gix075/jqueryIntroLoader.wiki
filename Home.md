@@ -6,6 +6,26 @@ This wiki is under costruction, please read documentation on [plugin homepage](h
 
 ## Plugin Hystory
 
+**version 1.5.0**<br>
+*------------------*<br>
+- New **"counterLoader"** animation added;<br>
+- Default exit effect optimized to prevent user errors during typing;
+- "delayAfter" default value changed to 0;
+- CSS properties changed for "preventScroll" option<br>
+*(before this fix body element had no css margin property setted on 0 value in prevent scroll mode)*
+
+**version 1.4.5**<br>
+*------------------*<br>
+Exit effects added on "letterLoader" animation.
+
+**version 1.4.4**<br>
+*------------------*<br>
+Some javascript changes
+
+**version 1.4.3**<br>
+*------------------*<br>
+onAfter function bug fixed on "lettersLoader" animation.<br>
+
 **version 1.4.2**<br>
 *------------------*<br>
 Some javascript bugs fixed.<br>
