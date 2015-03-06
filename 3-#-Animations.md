@@ -13,3 +13,15 @@ Options | Type | Description | Default Value
 **exitTime** | [INT] | *the time of exit animation* | 500
 **delayBefore** | [INT] | *the delay time after window load and before the animation start* | 500
 **delayAfter** | [INT] | *the delay time after animation* | 500
+
+##"simpleLoader" Animation
+This animation uses only global options
+
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**ease** | [STRING] | any valid ease name
+**style** | [STRING] | "light", "dark", "ocean", "forest", "fluoGreen", "fluoMagenta", "fluoYellow"
+**exitFx** | [STRING]| "fadeOut", "slideUp", "slideDown", "slideLeft", "slideRight"
+**exitTime** | [INT] | any number
+**delayBefore** | [INT] | any number
+**delayAfter** | [INT] | *not supported in this animation*
