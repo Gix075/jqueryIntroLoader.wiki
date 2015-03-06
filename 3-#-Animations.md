@@ -1,8 +1,8 @@
 jQueryIntroLoader provides some different kind of animations. Each animation uses both of commons and specific options.
 
 
-##GLOBAL ANIMATION OPTIONS
-On table below you can see the global options valid for all animations
+##ANIMATION OPTIONS DESCRIPTION
+On table below you can see options description
 
 Options | Type | Description | Default Value
 ------------ | ------------- | ------------- | -------------
@@ -14,8 +14,19 @@ Options | Type | Description | Default Value
 **delayBefore** | [INT] | *the delay time after window load and before the animation start* | 500
 **delayAfter** | [INT] | *the delay time after animation* | 500
 
+###Globals
+The following option are allowed for all animation
+
+Options | Type | Description | Default Value
+------------ | ------------- | ------------- | -------------
+**preventScroll** | [BOOL]| *block window scroll during animation* | false
+**stop** | [BOOL]| *plugin auto stop* | true
+**fixed** | [BOOL]| *add css position "fixed" to the loader * | true
+**onBefore** | [FUNC]| *function executed before plugin animation * | none
+**onAfter** | [FUNC]| *function executed after plugin animation * | none
+
 ##"simpleLoader" Animation
-This animation uses only global options
+All valid options for "simpleLoader" animation
 
 Options | Type | Accepted Values
 ------------ | ------------- | ------------- 
