@@ -13,17 +13,22 @@ Options | Type | Description | Default Value
 **exitTime** | [INT] | *the time of exit animation* | 500
 **delayBefore** | [INT] | *the delay time after window load and before the animation start* | 500
 **delayAfter** | [INT] | *the delay time after animation* | 500
+**preventScroll** | [BOOL]| *block window scroll during animation* | false
+**stop** | [BOOL]| *plugin auto stop* | true
+**fixed** | [BOOL]| *add css position "fixed" to the loader* | true
+**onBefore** | [FUNC]| *function executed before plugin animation* | none
+**onAfter** | [FUNC]| *function executed after plugin animation* | none
 
 ###Globals
 The following option are allowed for all animation
 
-Options | Type | Description | Default Value
------------- | ------------- | ------------- | -------------
-**preventScroll** | [BOOL]| *block window scroll during animation* | false
-**stop** | [BOOL]| *plugin auto stop* | true
-**fixed** | [BOOL]| *add css position "fixed" to the loader * | true
-**onBefore** | [FUNC]| *function executed before plugin animation * | none
-**onAfter** | [FUNC]| *function executed after plugin animation * | none
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**preventScroll** | [BOOL] | true/false
+**stop** | [BOOL] | true/false
+**fixed** | [BOOL] | true/false
+**onBefore** | [FUNC]| any functions
+**onAfter** | [FUNC]| any functions
 
 ##"simpleLoader" Animation
 All valid options for "simpleLoader" animation
