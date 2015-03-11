@@ -41,3 +41,21 @@ Options | Type | Accepted Values
 **exitTime** | [INT] | any number
 **delayBefore** | [INT] | any number
 **delayAfter** | [INT] | *not supported in this animation*
+
+**SPINJS Supported!**
+
+##"doubleLoader" Animation
+All valid options for "doubleLoader" animation
+
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**ease** | [STRING] | any valid ease name
+**style** | [STRING] | "light", "dark", "ocean", "forest", "fluoGreen", "fluoMagenta", "fluoYellow","light zebra", "dark zebra", "ocean zebra", "forest zebra", "fluoGreen zebra", "fluoMagenta zebra", "fluoYellow zebra"
+**exitFx** | [STRING]| *not supported in this animation*
+**exitTime** | [INT] | any number
+**delayBefore** | [INT] | any number
+**delayAfter** | [INT] | *not supported in this animation*
+**progbarTime** | [INT] | any number
+**progbarDelayAfter** | [INT] | any number
+
+**SPINJS Not supported for this animation!**
