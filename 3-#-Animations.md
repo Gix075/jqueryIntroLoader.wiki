@@ -61,7 +61,7 @@ Options | Type | Accepted Values
 **SPINJS Not supported for this animation!**
 
 ##"lettersLoader" Animation
-All valid options for "doubleLoader" animation
+All valid options for "lettersLoader" animation
 
 Options | Type | Accepted Values
 ------------ | ------------- | ------------- 
@@ -77,8 +77,8 @@ Options | Type | Accepted Values
 
 **SPINJS Supported!**
 
-##"simpleLoader" Animation
-All valid options for "simpleLoader" animation
+##"counterLoader" Animation
+All valid options for "counterLoader" animation
 
 Options | Type | Accepted Values
 ------------ | ------------- | ------------- 
