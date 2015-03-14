@@ -77,7 +77,7 @@ Options | Type | Accepted Values
 
 **SPINJS Supported!**
 
-`
+```javascript
 $(document).ready(function() { 
   $("#element").introLoader({ 
         animation: { 
@@ -100,8 +100,8 @@ $(document).ready(function() {
           color: '#fff', // #rgb or #rrggbb or array of colors 
          } 
       }); 
-}); - See more at: http://factory.brainleaf.eu/jqueryIntroLoader/documentation.php#animations
-`
+}); 
+```
 
 ##"counterLoader" Animation
 All valid options for "counterLoader" animation
