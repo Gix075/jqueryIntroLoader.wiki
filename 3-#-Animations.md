@@ -76,3 +76,18 @@ Options | Type | Accepted Values
 **lettersDelayTime** | [INT] | any number
 
 **SPINJS Supported!**
+
+##"simpleLoader" Animation
+All valid options for "simpleLoader" animation
+
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**ease** | [STRING] | any valid ease name
+**style** | [STRING] | "light", "dark", "ocean", "forest", "fluoGreen", "fluoMagenta", "fluoYellow"
+**exitFx** | [STRING]| "fadeOut", "slideUp", "slideDown", "slideLeft", "slideRight"
+**exitTime** | [INT] | any number
+**delayBefore** | [INT] | any number
+**delayAfter** | [INT] | *not supported in this animation*
+**animationTime** | [INT] | any number
+
+**SPINJS Not Supported!**
