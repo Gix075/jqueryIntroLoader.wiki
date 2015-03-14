@@ -59,3 +59,20 @@ Options | Type | Accepted Values
 **progbarDelayAfter** | [INT] | any number
 
 **SPINJS Not supported for this animation!**
+
+##"lettersLoader" Animation
+All valid options for "doubleLoader" animation
+
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**ease** | [STRING] | any valid ease name
+**style** | [STRING] | "light", "dark", "ocean", "forest", "fluoGreen", "fluoMagenta", "fluoYellow"
+**exitFx** | [STRING]| "fadeOut", "slideUp", "slideDown", "slideLeft", "slideRight"
+**exitTime** | [INT] | any number
+**animationTime** | [INT] | any number
+**delayBefore** | [INT] | any number
+**delayAfter** | [INT] | any number
+**loaderText** | [STRING] | any string
+**lettersDelayTime** | [INT] | any number
+
+**SPINJS Supported!**
