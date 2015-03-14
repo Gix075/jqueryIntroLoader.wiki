@@ -30,6 +30,9 @@ Options | Type | Accepted Values
 **onBefore** | [FUNC]| any functions
 **onAfter** | [FUNC]| any functions
 
+
+***
+
 ##"simpleLoader" Animation
 All valid options for "simpleLoader" animation
 
@@ -43,6 +46,8 @@ Options | Type | Accepted Values
 **delayAfter** | [INT] | *not supported in this animation*
 
 **SPINJS Supported!**
+
+***
 
 ##"doubleLoader" Animation
 All valid options for "doubleLoader" animation
@@ -60,6 +65,8 @@ Options | Type | Accepted Values
 
 **SPINJS Not supported for this animation!**
 
+***
+
 ##"lettersLoader" Animation
 All valid options for "lettersLoader" animation
 
@@ -76,6 +83,8 @@ Options | Type | Accepted Values
 **lettersDelayTime** | [INT] | any number
 
 **SPINJS Supported!**
+
+***
 
 ##"counterLoader" Animation
 All valid options for "counterLoader" animation
