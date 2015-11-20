@@ -49,6 +49,22 @@ Options | Type | Accepted Values
 
 ***
 
+##"cssLoader" Animation
+All valid options for "cssLoader" animation
+
+Options | Type | Accepted Values
+------------ | ------------- | ------------- 
+**ease** | [STRING] | any valid ease name
+**style** | [STRING] | "light", "dark", "ocean", "forest", "fluoGreen", "fluoMagenta", "fluoYellow"<br>You can use also some optional classes for circle sizes: **medium, large, half-circle**
+**exitFx** | [STRING]| "fadeOut", "slideUp", "slideDown", "slideLeft", "slideRight"
+**exitTime** | [INT] | any number
+**delayBefore** | [INT] | any number
+**delayAfter** | [INT] | *not supported in this animation*
+
+**SPINJS Not supported for this animation!**
+
+***
+
 ##"doubleLoader" Animation
 All valid options for "doubleLoader" animation
 
