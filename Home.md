@@ -6,6 +6,18 @@ This wiki is under costruction, please read documentation on [plugin homepage](h
 
 ## Plugin Hystory
 
+**version 1.6.2**<br>
+*------------------*<br>
+- Some little changes on demo files
+
+**version 1.6.1**<br>
+*------------------*<br>
+- Helper plugin **"SpinJs"** updated to version **2.1.0**
+
+**version 1.6.0**<br>
+*------------------*<br>
+- **New "gifLoader" Animation** added
+
 **version 1.5.0**<br>
 *------------------*<br>
 - New **"counterLoader"** animation added;<br>
